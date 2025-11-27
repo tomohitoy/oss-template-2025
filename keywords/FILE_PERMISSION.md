@@ -6,7 +6,7 @@
 
 ## 参考文献
 
-- [パーミッション (UNIX)](https://ja.wikipedia.org/wiki/パーミッション_(UNIX))
+- [パーミッションとは](https://www.miraiserver.ne.jp/column/about_permission/)
 - [アクセス権【access right】](https://e-words.jp/w/アクセス権.html)
 
 ## 作成者
@@ -14,4 +14,4 @@
 - 氏名: 落合颯介
 - 学籍番号: G384262023
 - 作成日: 2025-11-14
-- 最終更新日: 2025-11-15
+- 最終更新日: 2025-11-27
