@@ -7,6 +7,7 @@
 ## 参考文献
 
 - [Internet Explorer](https://ja.wikipedia.org/wiki/Internet_Explorer)
+- [Microsoft Internet Explorer - MDN Web Docs 用語集](https://developer.mozilla.org/ja/docs/Glossary/Microsoft_Internet_Explorer)
 
 ## 作成者
 

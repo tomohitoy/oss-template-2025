@@ -10,6 +10,7 @@
 ## 参考文献
 
 - [ソースコード](https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89)
+- [ソースコードとは何か？【プログラミング未経験者向け】](https://blog.senseshare.jp/source-code.html)
 
 ## 作成者
 
